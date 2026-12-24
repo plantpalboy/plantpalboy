@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: zines, sound, games, tools, art" />
+  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
 </p>
 
 <p align="center"><i>art, stories, images, video, sound · and the weird little tools i build to make them</i></p>

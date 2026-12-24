@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="plantpalboy: artist, builder, one-person studio" />
+  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: zines, sound, games, tools, art" />
 </p>
 
 <p align="center"><i>art, stories, images, video, sound · and the weird little tools i build to make them</i></p>
@@ -60,14 +60,18 @@ if one of these would be useful to you, open an issue on any of my public repos 
 
 ## stuff i use
 
-![Python](https://img.shields.io/badge/Python-1e1b1c?style=flat-square&logo=python&logoColor=fff8dd)
-![TypeScript](https://img.shields.io/badge/TypeScript-1e1b1c?style=flat-square&logo=typescript&logoColor=fff8dd)
-![Godot](https://img.shields.io/badge/Godot-1e1b1c?style=flat-square&logo=godotengine&logoColor=fff8dd)
-![GDScript](https://img.shields.io/badge/GDScript-1e1b1c?style=flat-square&logo=godotengine&logoColor=fff8dd)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-1e1b1c?style=flat-square&logoColor=fff8dd)
-![Ollama](https://img.shields.io/badge/Ollama-1e1b1c?style=flat-square&logo=ollama&logoColor=fff8dd)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-1e1b1c?style=flat-square&logoColor=fff8dd)
-![Blender](https://img.shields.io/badge/Blender-1e1b1c?style=flat-square&logo=blender&logoColor=fff8dd)
-![Aseprite](https://img.shields.io/badge/Aseprite-1e1b1c?style=flat-square&logo=aseprite&logoColor=fff8dd)
-![OpenSCAD](https://img.shields.io/badge/OpenSCAD-1e1b1c?style=flat-square&logoColor=fff8dd)
-![Windows](https://img.shields.io/badge/Windows-1e1b1c?style=flat-square&logo=windows&logoColor=fff8dd)
+![Python](https://img.shields.io/badge/Python-1c1c1e?style=flat-square&logo=python&logoColor=449dff)
+![TypeScript](https://img.shields.io/badge/TypeScript-1c1c1e?style=flat-square&logo=typescript&logoColor=449dff)
+![Godot](https://img.shields.io/badge/Godot-1c1c1e?style=flat-square&logo=godotengine&logoColor=449dff)
+![GDScript](https://img.shields.io/badge/GDScript-1c1c1e?style=flat-square&logo=godotengine&logoColor=449dff)
+![ComfyUI](https://img.shields.io/badge/ComfyUI-1c1c1e?style=flat-square&logoColor=449dff)
+![Ollama](https://img.shields.io/badge/Ollama-1c1c1e?style=flat-square&logo=ollama&logoColor=449dff)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-1c1c1e?style=flat-square&logoColor=449dff)
+![Blender](https://img.shields.io/badge/Blender-1c1c1e?style=flat-square&logo=blender&logoColor=449dff)
+![Aseprite](https://img.shields.io/badge/Aseprite-1c1c1e?style=flat-square&logo=aseprite&logoColor=449dff)
+![OpenSCAD](https://img.shields.io/badge/OpenSCAD-1c1c1e?style=flat-square&logoColor=449dff)
+![Windows](https://img.shields.io/badge/Windows-1c1c1e?style=flat-square&logo=windows&logoColor=449dff)
+
+<p align="center">
+  <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it" />
+</p>

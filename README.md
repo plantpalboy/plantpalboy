@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog sits in front of a huge moon next to a big leafy plant. it barks, and six old computers light up one by one: agent workflows, model optimizations, sound, games, tools, art" />
+  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
 </p>
 
 <p align="center"><i>artist + builder. i run a crew of ai agents and i check everything they make</i></p>

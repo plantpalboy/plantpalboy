@@ -10,7 +10,7 @@
 
 i'm an artist who builds software with ai agents. i come up with the idea, split the work between agents, check what comes back, and decide what stays. ai writes a lot of the code here and i'm not hiding that lol. what i'm good at is knowing what to ask for and telling when it's wrong
 
-**i'm looking for work.** ai workflows, agent stuff, creative tech, helping a team actually get use out of ai. if that's you, **[say hi here](https://bloopmaker.net/about.html)**, it goes straight to my inbox
+**i'm looking for work.** ai workflows, agent stuff, creative tech, helping a team actually get use out of ai. if that's you, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
 
 ## how a job goes through my crew
 

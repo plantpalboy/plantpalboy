@@ -48,20 +48,11 @@ my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i
 
 these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way. i mostly work alone, so this is kind of my studio
 
-## also in the studio
+## what i'm into
 
-not public yet, but this is what i'm playing with
+experimental film and video, concrete poetry, old computers, surreal and absurd stuff, and small tools with a strong point of view
 
-- **NULL.bit** · a zine that prints itself every morning. found stuff from public archives, laid out like concrete poetry, written by a local model
-- **agent.wire** · its sister zine. daily ai news for people who work with agents
-- **motif.forge** · my own text based algorithmic music composer
-- **RESONANCE** · a game, kind of a music lab where little creatures build towns and discover sound
-- **3d.print** · local ai 3d print workshop. describe a part, get a checked, sliced file
-- **cremaster.index** · a research vault of materials and motifs that keep coming back in experimental film and sculpture
-
-i'm into experimental film and video, concrete poetry, old computers, surreal and absurd stuff, and small tools with a strong point of view
-
-i'm putting more of this out as open source. if one of these would be useful to u, open an issue on any of my public repos and tell me, it helps me pick what goes out first
+i'm putting more of my stuff out as open source. if there's something that would be useful to u, open an issue on any of my public repos and tell me, it helps me pick what goes out first
 
 ## stuff i use
 

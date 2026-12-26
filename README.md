@@ -27,16 +27,16 @@ if you like how i work, have a question or wanna make something together, **[say
 
 i run it all through [paseo](https://paseo.sh), swapping models and workflows day to day depending on the job.
 
-## stuff i stick to
+### stuff i stick to
 
-- **i don't believe ai just bc it sounds sure.** it sounds right even when it's wrong, so i test it. if it doesn't hold up, it's gone
-- **one thing at a time.** that way when something gets better or breaks, i know why
-- **experiments stay away from the real thing.** so a wild idea can't break what's already running
-- **the cheapest model that can actually do it.** everyday stuff runs on my own computer, so it's free and stays private
-- **not everything needs ai.** sometimes plain code is just better
-- **i write it down.** setup guides for people who never met me, what's done and what isn't
+- **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. everything gets tested against real output—if it doesn't hold up, it gets cut.
+- **one change at a time.** when something speeds up or breaks, i want to know exactly why.
+- **keep experiments off the live setup.** wild ideas run in their own lane so they can't wreck what's already working.
+- **smallest model that gets it done.** everyday work runs locally on my own machine—free, fast, and private.
+- **plain code over forced ai.** if a simple script does it better, i'm not wrapping a model around it.
+- **leave clean notes.** setup docs written for someone who's never met me, plus a clear list of what's done and what's left.
 
-also i was an artist way before any of this, so i care how a thing feels to use, not only if it runs
+i was an artist way before any of this, so i care how a thing actually feels to use, not just whether it runs.
 
 ## local ai
 

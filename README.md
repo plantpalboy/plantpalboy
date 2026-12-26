@@ -18,14 +18,14 @@ if you like how i work, have a question or wanna make something together, **[say
   <img src="./crew.gif" width="100%" alt="six little windows. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others, the sun comes up behind them, and its beams run through every window" />
 </p>
 
-1. **idea.** that's me. usually it starts as an art thing and turns into software
-2. **plan.** a planner agent breaks it into small pieces
-3. **build.** builders and subagents take pieces at the same time. if one gets stuck or a provider goes down, another one takes over
-4. **check.** the work gets checked separately, against the real code and the weird edge cases. agents say "done" all the time, i check anyway
-5. **my call.** i look at it. i keep it, send it back or throw it out
-6. **ship.** small changes at a time, and a "still to do" list so anyone can pick up where i stopped
+1. **idea.** starts with me. usually it begins as an art experiment or a weird question and turns into software.
+2. **plan.** a lead agent breaks it into small, testable pieces and keeps the live setup protected.
+3. **build.** subagents work through pieces in parallel. if one gets stuck or a provider drops out, another picks it up without stalling the run.
+4. **check.** everything gets verified separately against real code and edge cases. agents love saying "done," so nothing gets trusted until it proves itself.
+5. **my call.** i look at the actual output and numbers, then decide what stays, what goes back, and what gets thrown out.
+6. **ship.** small, verified commits and a clean handoff list so the next session (or anyone else) can pick up right where i stopped.
 
-i run it all through [paseo](https://paseo.sh). i switch models and workflows day to day depending on the job
+i run it all through [paseo](https://paseo.sh), swapping models and workflows day to day depending on the job.
 
 ## stuff i stick to
 

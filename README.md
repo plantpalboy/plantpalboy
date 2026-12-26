@@ -8,11 +8,11 @@
 
 ## hey
 
-i'm an artist who builds software with ai agents. i come up with the idea, split the work between agents, check what comes back, and decide what stays. ai writes a lot of the code here and i'm not hiding that lol. what i'm good at is knowing what to ask for and telling when it's wrong
+i'm an artist who builds software with ai agents. i come up with the idea, split the work between agents, check what comes back, and decide what stays. ai writes a lot of the code here and i'm not hiding that lol. my part is knowing what to ask for and telling when it's wrong
 
-**i'm looking for work.** ai workflows, agent stuff, creative tech, helping a team actually get use out of ai. if that's you, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
+if you like how i work, have a question or wanna make something together, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
 
-## how a job goes through my crew
+## how an idea goes through my crew
 
 <p align="center">
   <img src="./crew.gif" width="100%" alt="six little windows. 1 idea: the typed dog thinks of a plant. 2 plan: a robot cuts the drawing into four pieces. 3 build: four robots each build a piece and one gets it wrong. 4 check: another robot goes over it, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others" />
@@ -22,28 +22,29 @@ i'm an artist who builds software with ai agents. i come up with the idea, split
 2. **plan.** a planner agent breaks it into small pieces
 3. **build.** builders and subagents take pieces at the same time. if one gets stuck or a provider goes down, another one takes over
 4. **check.** the work gets checked separately, against the real code and the weird edge cases. agents say "done" all the time, i check anyway
-5. **my call.** i look at it. i merge it, send it back or throw it out
-6. **ship.** small prs, and a "still to do" list so anyone can pick up where i stopped
+5. **my call.** i look at it. i keep it, send it back or throw it out
+6. **ship.** small changes at a time, and a "still to do" list so anyone can pick up where i stopped
 
 i run it all through [paseo](https://paseo.sh). i switch models and workflows day to day depending on the job
 
-## why u might want that on your team
+## stuff i stick to
 
-- **less bad ai work gets through.** ai sounds right even when it's wrong, so i test it. if it doesn't hold up, it's gone
-- **you'll know why something changed.** i try one thing at a time, away from whatever is already running, so a wild idea can't break the real thing
-- **it doesn't cost a fortune.** i go with the cheapest model that can actually do the job. everyday stuff runs on my own computer, so it's free and stays private
-- **not everything needs ai.** sometimes plain code is just better and i'll tell you that
-- **other people can use it after.** i write setup guides for people who never met me, and i say what's done and what isn't
+- **i don't believe ai just bc it sounds sure.** it sounds right even when it's wrong, so i test it. if it doesn't hold up, it's gone
+- **one thing at a time.** that way when something gets better or breaks, i know why
+- **experiments stay away from the real thing.** so a wild idea can't break what's already running
+- **the cheapest model that can actually do it.** everyday stuff runs on my own computer, so it's free and stays private
+- **not everything needs ai.** sometimes plain code is just better
+- **i write it down.** setup guides for people who never met me, what's done and what isn't
 
 also i was an artist way before any of this, so i care how a thing feels to use, not only if it runs
 
 ## local ai
 
-i run my own models on my desktop too (llama.cpp + ollama). i spend a lot of time tuning them, stuff like quantized builds, small draft models and big context windows. my own little gateway pauses my other gpu jobs while a model runs so nothing fights over the card
+i run my own models on my desktop too (llama.cpp + ollama), so the ai is on my computer and not on some company's server. i spend a lot of time tuning them, stuff like quantized builds, small draft models and big context windows. my own little gateway pauses my other gpu jobs while a model runs so nothing fights over the card
 
 ## before all this
 
-my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i ran from 2006 to 2024. music, art, videos, and work with brands (Heelys, Follow Your Heart, Burger King x Kevin Jonas, mayk.it x Grammys, it's all on the site). it's resting right now, might come back soon idk lol
+my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i ran from 2006 to 2024. music, art, videos, some work with brands. it's resting right now, might come back soon idk lol
 
 these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way. i mostly work alone, so this is kind of my studio
 

@@ -15,7 +15,7 @@ if you like how i work, have a question or wanna make something together, **[say
 ## how an idea goes through my crew
 
 <p align="center">
-  <img src="./crew.gif" width="100%" alt="six little windows. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others, the sun comes up behind them, and its beams run through every window" />
+  <img src="./crew.gif" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others" />
 </p>
 
 1. **idea.** starts with me. usually it begins as an art experiment or a weird question and turns into software.

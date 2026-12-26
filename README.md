@@ -29,10 +29,10 @@ i run it all through [paseo](https://paseo.sh), swapping models and workflows da
 
 ### stuff i stick to
 
-- **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. everything gets tested against real output—if it doesn't hold up, it gets cut.
+- **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. everything gets tested against real output. if it doesn't hold up, it gets cut.
 - **one change at a time.** when something speeds up or breaks, i want to know exactly why.
 - **keep experiments off the live setup.** wild ideas run in their own lane so they can't wreck what's already working.
-- **smallest model that gets it done.** everyday work runs locally on my own machine—free, fast, and private.
+- **smallest model that gets it done.** everyday work runs locally on my own machine. free, fast, and private.
 - **plain code over forced ai.** if a simple script does it better, i'm not wrapping a model around it.
 - **leave clean notes.** setup docs written for someone who's never met me, plus a clear list of what's done and what's left.
 

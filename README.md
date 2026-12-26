@@ -37,13 +37,6 @@ i run it all through [paseo](https://paseo.sh). i switch models and workflows da
 
 also i was an artist way before any of this, so i care how a thing feels to use, not only if it runs
 
-## see it for real
-
-- **[Switchboard](https://github.com/plantpalboy/switch.board)** · windows app that lets a bunch of programs share one gpu without fighting. setup guide for strangers, [tests on windows and linux](https://github.com/plantpalboy/switch.board/actions) every push, and agents can run it from the command line. the app itself is plain code, no ai running in it. open source, mit
-- **[bloop maker](https://github.com/plantpalboy/bloop-maker)** · makes chiptune songs in your browser from music rules instead of a model. same seed, same song, every time. [play with it](https://bloopmaker.net)
-- **[Howdy, Bug Hill](https://github.com/plantpalboy/howdy-bug-hill-website)** · top down pixel art game i'm making in godot. still early so it's only [the site](https://howdybughill.com) out right now
-- **the pictures on this page** · agents drew them with code, in my style, with me picking and sending stuff back. the sleeping dog at the bottom got sent back bc the first one looked real bad lol
-
 ## local ai
 
 i run my own models on my desktop too (llama.cpp + ollama). i spend a lot of time tuning them, stuff like quantized builds, small draft models and big context windows. my own little gateway pauses my other gpu jobs while a model runs so nothing fights over the card

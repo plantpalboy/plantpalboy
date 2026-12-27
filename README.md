@@ -8,9 +8,29 @@
 
 ## hey
 
+most of my ideas start with a question nobody asked. what if files could rot? what if a graphics card had a telephone operator? then i build it to find out
+
 i'm an artist who builds software with ai agents. i come up with the idea, split the work between agents, check what comes back, and decide what stays. ai writes a lot of the code here and i'm not hiding that lol. my part is knowing what to ask for and telling when it's wrong
 
-if you like how i work, have a question or wanna make something together, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
+i'm looking for a team to do this with. if that's you, or you have a question or wanna make something together, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
+
+## things i made
+
+**u can open these right now**
+
+- **[bloop maker](https://bloopmaker.net)** writes original game music from rules, no ai at all. every song comes from a number, and the same number always plays the same song ([code](https://github.com/plantpalboy/bloop-maker))
+- **[switchboard](https://github.com/plantpalboy/switch.board)** shares one graphics card between a bunch of programs. it looks like an old telephone exchange, and u drag the cable to whoever goes next
+- **[howdy, bug hill](https://howdybughill.com)** is a little pixel game about friendship and small town weirdness. it's still early
+
+**still in the workshop**
+
+- a cellar for files. put a poem or a song in there, and over a few weeks it ages like an old cassette or wet cardboard
+- a little press that finds one strange thing every morning at 5, writes a zine page about it with a model on my own computer, and prints it as a sticker
+- a video format made to fall apart beautifully instead of staying sharp
+
+**in other people's projects**
+
+when something breaks in a tool i use, i fix it and send it back. [one is in glimmer-turbo now](https://github.com/NevermindNilas/glimmer-turbo/pull/5), and more are waiting in [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35827), [opencode](https://github.com/anomalyco/opencode/pull/76024) and [castor](https://github.com/usecastor/castor/pull/48)
 
 ## how an idea goes through my crew
 
@@ -18,39 +38,35 @@ if you like how i work, have a question or wanna make something together, **[say
   <img src="./crew.gif" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others" />
 </p>
 
-1. **idea.** starts with me. usually it begins as an art experiment or a weird question and turns into software.
-2. **plan.** a lead agent breaks it into small, testable pieces and keeps the live setup protected.
-3. **build.** subagents work through pieces in parallel. if one gets stuck or a provider drops out, another picks it up without stalling the run.
-4. **check.** everything gets verified separately against real code and edge cases. agents love saying "done," so nothing gets trusted until it proves itself.
+1. **idea.** starts with me. usually an art experiment or a weird question.
+2. **plan.** a lead agent cuts it into small pieces that can each be tested.
+3. **build.** a bunch of agents work at the same time. if one gets stuck, another picks it up.
+4. **check.** other agents go over it against the real code. agents love saying "done," so nothing gets trusted until it proves itself.
 5. **my call.** i look at the actual output and numbers, then decide what stays, what goes back, and what gets thrown out.
-6. **ship.** small, verified commits and a clean handoff list so the next session (or anyone else) can pick up right where i stopped.
+6. **ship.** small commits and clean notes, so anyone can pick up right where i stopped.
 
 i run it all through [paseo](https://paseo.sh), swapping models and workflows day to day depending on the job.
 
 ### stuff i stick to
 
-- **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. everything gets tested against real output. if it doesn't hold up, it gets cut.
+- **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. if it doesn't hold up, it gets cut.
 - **one change at a time.** when something speeds up or breaks, i want to know exactly why.
-- **keep experiments off the live setup.** wild ideas run in their own lane so they can't wreck what's already working.
-- **smallest model that gets it done.** everyday work runs locally on my own machine. free, fast, and private.
 - **plain code over forced ai.** if a simple script does it better, i'm not wrapping a model around it.
-- **leave clean notes.** setup docs written for someone who's never met me, plus a clear list of what's done and what's left.
+- **smallest model that gets it done.** everyday work runs on my own machine. free, fast, and private.
 
 i was an artist way before any of this, so i care how a thing actually feels to use, not just whether it runs.
 
 ## local ai
 
-i run my own models on my desktop too (llama.cpp + ollama), so the ai is on my computer and not on some company's server. i spend a lot of time tuning them, stuff like quantized builds, small draft models and big context windows. my own little gateway pauses my other gpu jobs while a model runs so nothing fights over the card
-
-when something's too big for my 3090, i rent cloud gpus on [runpod](https://www.runpod.io) and test + quantize it there in jupyter
+i run my own models at home (llama.cpp + ollama), so the ai is on my computer and not on some company's server. i spend a lot of time tuning them to get more out of one 3090. too big for that? i rent gpus on [runpod](https://www.runpod.io) and test + quantize it there
 
 ## before all this
 
-my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i ran from 2006 to 2024. music, art, videos, some work with brands. it's resting right now, might come back soon idk lol
+my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i ran from 2006 to 2024. music, art, videos, some work with brands, and a usa tour with my ukulele. it's resting right now, might come back soon idk lol
 
-these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way. i mostly work alone, so this is kind of my studio
+in 2022 i was making ai videos, some took 8 hours to render, and helping people in the open source community fix their setups. from 2023 to 2025 i was a lead at [ello](https://ello.com), making children's books with ai art. my part was getting a character to look the same on every page, back when that was really hard
 
-i was already deep in computers before ai showed up. i taught myself arch linux and vim, and wrote my whole hyprland setup by hand. illustrator, photoshop, after effects, premiere and indesign are still my main tools
+i taught myself arch linux and vim before ai showed up, and wrote my whole hyprland setup by hand. illustrator, photoshop, after effects, premiere and indesign are still my main tools. these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way
 
 ## what i'm into
 
@@ -58,7 +74,9 @@ experimental film and video, concrete poetry, old computers, surreal and absurd 
 
 i'm putting more of my stuff out as open source. if there's something that would be useful to u, open an issue on any of my public repos and tell me, it helps me pick what goes out first
 
-## stuff i use
+<details>
+<summary><b>open my toolbox</b></summary>
+<br>
 
 [![Python](https://img.shields.io/badge/Python-1c1c1e?style=flat-square&logo=python&logoColor=449dff)](https://www.python.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-1c1c1e?style=flat-square&logo=typescript&logoColor=449dff)](https://www.typescriptlang.org)
@@ -99,6 +117,10 @@ i'm putting more of my stuff out as open source. if there's something that would
 [![Windows](https://img.shields.io/badge/Windows-1c1c1e?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjNDQ5ZGZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRpdGxlPldpbmRvd3M8L3RpdGxlPjxwYXRoIGQ9Ik0wIDBoMTEuNHYxMS40SDBabTEyLjYgMEgyNHYxMS40SDEyLjZaTTAgMTIuNmgxMS40VjI0SDBabTEyLjYgMEgyNFYyNEgxMi42Ii8%2BPC9zdmc%2B&logoColor=449dff)](https://www.microsoft.com/windows)
 [![SQLite](https://img.shields.io/badge/SQLite-1c1c1e?style=flat-square&logo=sqlite&logoColor=449dff)](https://sqlite.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-1c1c1e?style=flat-square&logo=fastapi&logoColor=449dff)](https://fastapi.tiangolo.com)
+
+</details>
+
+<br>
 
 <p align="center">
   <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it" />

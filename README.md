@@ -67,6 +67,14 @@ i'm putting more of my stuff out as open source. if there's something that would
 ![Aseprite](https://img.shields.io/badge/Aseprite-1c1c1e?style=flat-square&logo=aseprite&logoColor=449dff)
 ![OpenSCAD](https://img.shields.io/badge/OpenSCAD-1c1c1e?style=flat-square&logoColor=449dff)
 ![Windows](https://img.shields.io/badge/Windows-1c1c1e?style=flat-square&logo=windows&logoColor=449dff)
+![Lua](https://img.shields.io/badge/Lua-1c1c1e?style=flat-square&logo=lua&logoColor=449dff)
+![HTML5](https://img.shields.io/badge/HTML5-1c1c1e?style=flat-square&logo=html5&logoColor=449dff)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-1c1c1e?style=flat-square&logo=huggingface&logoColor=449dff)
+![PyTorch](https://img.shields.io/badge/PyTorch-1c1c1e?style=flat-square&logo=pytorch&logoColor=449dff)
+![NumPy](https://img.shields.io/badge/NumPy-1c1c1e?style=flat-square&logo=numpy&logoColor=449dff)
+![Jupyter](https://img.shields.io/badge/Jupyter-1c1c1e?style=flat-square&logo=jupyter&logoColor=449dff)
+![Illustrator](https://img.shields.io/badge/Illustrator-1c1c1e?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjNDQ5ZGZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRpdGxlPkFkb2JlIElsbHVzdHJhdG9yPC90aXRsZT48cGF0aCBkPSJtMTAuNSAxMC43LS4zLS45TDEwIDlsLS4yLS44LS40IDEuMy0uNSAxLjUtLjQgMS40SDExek0xOS44LjNINC4zQTQgNCAwIDAgMCAwIDQuNnYxNC45YzAgMi4zIDEuOSA0LjIgNC4zIDQuMmgxNS41YzIuMyAwIDQuMi0xLjkgNC4yLTQuMnYtMTVDMjQgMi4zIDIyLjEuNCAxOS44LjRtLTUuMSAxNi41aC0yLjNsLS44LTIuNUg4bC0uOCAyLjQtLjEuMUg1di0uMWwzLjItOS4zVjdsLjEtLjYuMS0uMWgyLjdsMy43IDEwLjR6bTMuNC0uMS0uMS4xaC0ybC0uMS0uMVY4LjhoMnEuMyAwIC4yLjJ6bS0uMi05cS0uNC4zLTEgLjN0LS44LS4zLS40LTFxMC0uNC40LS45LjQtLjMuOS0uM3QxIC4zbC4yIDFxMCAuNC0uMy45Ii8%2BPC9zdmc%2B&logoColor=449dff)
+![Photoshop](https://img.shields.io/badge/Photoshop-1c1c1e?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjNDQ5ZGZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHRpdGxlPkFkb2JlIFBob3Rvc2hvcDwvdGl0bGU%2BPHBhdGggZD0ibTkuOSA4LjQtMS4yLS4ySDcuNnYzLjRoLjlxLjYgMCAxLjItLjIuNSAwIC44LS41LjMtLjMuMy0xIDAtLjQtLjItMXpNMTkuOC4zSDQuM0E0IDQgMCAwIDAgMCA0LjZ2MTQuOGMwIDIuNCAxLjkgNC4zIDQuMyA0LjNoMTUuNWMyLjMgMCA0LjItMS45IDQuMi00LjNWNC42QzI0IDIuMiAyMi4xLjMgMTkuOC4zTTEyLjQgMTJxLS42LjgtMS43IDEuMi0xIC4zLTIuMi4zaC0uOXYzLjJsLS4xLjFINS40VjYuM2guMWwuNi0uMWgyLjVxMS4yIDAgMiAuM3QxLjQuOC43IDEuMS4zIDEuM3EwIDEuMy0uNiAyLjJtNyAzLjhxLS40LjYtMSAxbC0xLjkuMmE3IDcgMCAwIDEtMi40LS40di0ybDEuMy41IDEuMi4xLjgtLjFxLjMgMCAuMy0uNCAwLS4zLS4zLS40LS4xLS4yLTEtLjVsLTEuNC0uN3EtLjQtLjMtLjctLjktLjMtLjQtLjItMWEyIDIgMCAwIDEgMS4zLTIuMXEuOC0uNCAxLjgtLjRsMS4yLjEgMSAuM1YxMXEtLjIuMS0uMiAwbC0xLS4zaC0xLjdxLS4yIDAtLjMuMnYuNWwuNC4zLjcuMyAxLjUuN3EuNS40LjguOXQuMiAxcS4xLjgtLjQgMS4zIi8%2BPC9zdmc%2B&logoColor=449dff)
 
 <p align="center">
   <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it" />

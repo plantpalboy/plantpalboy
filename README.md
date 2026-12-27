@@ -42,11 +42,15 @@ i was an artist way before any of this, so i care how a thing actually feels to 
 
 i run my own models on my desktop too (llama.cpp + ollama), so the ai is on my computer and not on some company's server. i spend a lot of time tuning them, stuff like quantized builds, small draft models and big context windows. my own little gateway pauses my other gpu jobs while a model runs so nothing fights over the card
 
+when something's too big for my 3090, i rent cloud gpus on [runpod](https://www.runpod.io) and test + quantize it there in jupyter
+
 ## before all this
 
 my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i ran from 2006 to 2024. music, art, videos, some work with brands. it's resting right now, might come back soon idk lol
 
 these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way. i mostly work alone, so this is kind of my studio
+
+i was already deep in computers before ai showed up. i taught myself arch linux and vim, and wrote my whole hyprland setup by hand. illustrator, photoshop, after effects, premiere and indesign are still my main tools
 
 ## what i'm into
 

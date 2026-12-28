@@ -39,6 +39,8 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 - **[glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5)**: chats that shared a system prompt kept recomputing the same prefix. added a shared prompt cache for chat prompts.
 - **[openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019)**: cohere v2 chat and streaming events were missing or raising attribute errors. rebuilt event emission for v2 responses and messages, with regression tests.
 - **[git-cliff #1719](https://github.com/orhun/git-cliff/pull/1719)**: prepending a changelog duplicated the header when the old file used crlf, was trimmed, or was post-processed. now matches the rendered header reliably and adds tests.
+- **[Portkey-AI/gateway #1990](https://github.com/Portkey-AI/gateway/pull/1990)**: when a streaming client disconnected, upstream model requests kept running and retrying. now cancels the upstream reader and passes the client abort signal into fetch, merged with timeout handling.
+- **[llama-swap #1565](https://github.com/mostlygeek/llama-swap/pull/1565)**: aliases of unlisted models were not listed correctly and trimmed self-aliases could expose the hidden model id. now lists aliases for unlisted models when enabled, skips trimmed self-aliases, and documents the interaction.
 
 ## how an idea goes through my crew
 

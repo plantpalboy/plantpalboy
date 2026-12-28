@@ -2,7 +2,7 @@
   <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
 </p>
 
-<p align="center"><i>artist + builder. i run a crew of ai agents and i check everything they make</i></p>
+<p align="center"><i>artist + builder. i make art and write code to make more art</i></p>
 
 ---
 
@@ -10,7 +10,11 @@
 
 most of my ideas start with a question nobody asked. what if files could rot? what if a graphics card had a telephone operator? then i build it to find out
 
-i'm an artist who builds software with ai agents. i come up with the idea, split the work between agents, check what comes back, and decide what stays. ai writes a lot of the code here and i'm not hiding that lol. my part is knowing what to ask for and telling when it's wrong
+i'm an artist first. i also build the tools i wish i had. before i started using ai i taught myself arch linux and vim and wrote my whole hyprland setup by hand
+
+how much more can i squeeze out of one rtx 3090? apparently i can spend a lot of time on that question lol. i tune local models, work on cuda kernels and quantization, and benchmark the changes on my card. i've also spent time on rented h200s tracking down why a model would crash when the conversation got long
+
+i write and debug code and my crew of ai agents helps me try more ideas faster. if an agent tells me something's faster i wanna know which part and by how much. i read the errors, follow the traces, check the profiler and run the benchmarks myself. that's how i decide what stays and what gets cut
 
 i'm looking for a team to do this with. if that's you, or you have a question or wanna make something together, **[say hi here](mailto:plantpalboy@gmail.com)** (plantpalboy@gmail.com), it goes straight to my inbox
 
@@ -70,7 +74,7 @@ my main project is **[SNCKPCK](https://snckpck.com/about)**, a diy art project i
 
 in 2022 i was making ai videos, some took 8 hours to render, and helping people in the open source community fix their setups. from 2023 to 2025 i was a lead at [ello](https://ello.com), making children's books with ai art. my part was getting a character to look the same on every page, back when that was really hard
 
-i taught myself arch linux and vim before ai showed up, and wrote my whole hyprland setup by hand. illustrator, photoshop, after effects, premiere and indesign are still my main tools. these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way
+illustrator, photoshop, after effects, premiere and indesign are still my main tools. these days i make art, stories, images and video, a lot of it for stock, and build my own tools along the way
 
 ## what i'm into
 

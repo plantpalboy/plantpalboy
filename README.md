@@ -28,7 +28,7 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 
 **in other people's projects**
 
-when something breaks in a tool i use, i fix it and send it back. [one is in glimmer-turbo now](https://github.com/NevermindNilas/glimmer-turbo/pull/5), and more are waiting in [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35827), [opencode](https://github.com/anomalyco/opencode/pull/76024), [castor](https://github.com/usecastor/castor/pull/48) and [hermes-agent](https://github.com/NousResearch/hermes-agent/pull/177574)
+when something breaks in a tool i use, i fix it and send it back. one is in [glimmer-turbo](https://github.com/NevermindNilas/glimmer-turbo/pull/5) now, and more are waiting in [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/35827), [opencode](https://github.com/anomalyco/opencode/pull/76024), [castor](https://github.com/usecastor/castor/pull/48) and [hermes-agent](https://github.com/NousResearch/hermes-agent/pull/177574)
 
 ## how an idea goes through my crew
 

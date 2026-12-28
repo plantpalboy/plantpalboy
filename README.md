@@ -34,10 +34,10 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 
 when something breaks in a tool i use, i fix it and send it back. a few of the bigger fixes i sent upstream:
 
+- **[TIC-80 #3313](https://github.com/nesbox/TIC-80/pull/3313)**: the Lua outline only matched literal `function ` text, so assigned, table, bracketed-key and multi-line functions were missed and comments or strings could show up as functions. replaced it with a scanner that understands Lua comments, strings, keywords and function forms, with tests.
+- **[p5.js-web-editor #4508](https://github.com/processing/p5.js-web-editor/pull/4508)**: previews created new blob URLs for plain text, scripts and HTML on every render and never revoked the old ones. now tracks each batch and revokes the previous one on rerender, stop and unmount, including pending timer batches, with tests.
 - **[hermes-agent #177574](https://github.com/NousResearch/hermes-agent/pull/177574)**: timed-out pre-push checks crashed the whole summary and left child processes running. rebuilt the check lifecycle with per-job timeouts, process groups on unix, job objects on windows, and complete sibling results.
 - **[KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)**: restarting the channel server on windows could leave helper processes and old keys alive. now reaps the whole process tree before respawn, handles cancellation and launcher exit, and uses a windows job object.
-- **[glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5)**: chats that shared a system prompt kept recomputing the same prefix. added a shared prompt cache for chat prompts.
-- **[openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019)**: cohere v2 chat and streaming events were missing or raising attribute errors. rebuilt event emission for v2 responses and messages, with regression tests.
 - **[threecrate #263](https://github.com/rajgandhi1/threecrate/pull/263)**: ball pivoting left almost every edge open on a simple sphere because triangles did not share vertices. reworked surface construction so the result is one connected component with nearly all edges closed.
 
 ## how an idea goes through my crew

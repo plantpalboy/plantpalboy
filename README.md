@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.gif" width="100%" alt="Daniel James Alexander: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
+  <img src="./header.gif" width="100%" alt="Daniel James Alexander: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art. some of the crew drop by: Fuzz Kaiju looks over the letters, Drizzle walks through the code rain under a private cloud, Memory Houdini hangs upside down from the top" />
 </p>
 
 <p align="center"><i>artist + builder. i make art and write code to make more art</i></p>
@@ -54,6 +54,24 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 6. **ship.** small commits and clean notes, so anyone can pick up right where i stopped.
 
 i run it all through [paseo](https://paseo.sh), swapping models and workflows day to day depending on the job.
+
+### some of them have faces now
+
+<p align="center">
+  <img src="./faces/helper.gif" width="118" alt="helper: a small old beige computer covered in sticky notes, smiling on its own screen" />
+  <img src="./faces/slice-e.gif" width="118" alt="Slice E: a slice of toast with a fried egg on it. the yolk is one of the eyes" />
+  <img src="./faces/fuzz-kaiju.gif" width="118" alt="Fuzz Kaiju: a big furry teal monster with three eyes, a huge smile and a small pink party hat" />
+  <img src="./faces/memory-houdini.gif" width="118" alt="Memory Houdini: an escape artist hanging upside down, long black hair falling towards the floor" />
+  <img src="./faces/vault-breaker.gif" width="118" alt="Vault Breaker: a raccoon in a red beanie listening to a small safe with a stethoscope" />
+  <img src="./faces/drizzle.gif" width="118" alt="Drizzle: a teal troll with a very long nose, wet blue hair and a private rain cloud" />
+</p>
+
+- **helper:** "done. also i moved your cup, it was near the edge."
+- **Slice E** checks everybody's plans and lives in the toaster. there's a small rug
+- **Fuzz Kaiju:** "HELLO. I AM TYPING WITH ONE FINGER. IT IS GOING WELL."
+- **Memory Houdini:** "hey, nice ceiling. you're standing on it."
+- **Vault Breaker** got the safe open. there was a smaller safe in it, and lunch was in that one
+- **Drizzle:** "sorry. sorry about the floor. sorry, that's your bag."
 
 ### stuff i stick to
 
@@ -131,5 +149,5 @@ i'm putting more of my stuff out as open source. if there's something that would
 <br>
 
 <p align="center">
-  <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it" />
+  <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it. Slice E, a slice of toast, naps on the dog's back. Vault Breaker the raccoon tries to sneak past with a safe, and helper, the old computer, pops up to see what's going on" />
 </p>

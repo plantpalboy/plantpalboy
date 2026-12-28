@@ -18,9 +18,7 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 
 **u can open these right now**
 
-- **[bloop maker](https://bloopmaker.net)** writes original game music from rules, no ai at all. every song comes from a number, and the same number always plays the same song ([code](https://github.com/plantpalboy/bloop-maker))
 - **[switchboard](https://github.com/plantpalboy/switch.board)** shares one graphics card between a bunch of programs. it looks like an old telephone exchange, and u drag the cable to whoever goes next
-- **[howdy, bug hill](https://howdybughill.com)** is a little pixel game about friendship and small town weirdness. it's still early
 
 **still in the workshop**
 

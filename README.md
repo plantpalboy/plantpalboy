@@ -35,6 +35,7 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 when something breaks in a tool i use, i fix it and send it back. a few of the bigger fixes i sent upstream:
 
 - **[hermes-agent #177574](https://github.com/NousResearch/hermes-agent/pull/177574)**: timed-out pre-push checks crashed the whole summary and left child processes running. rebuilt the check lifecycle with per-job timeouts, process groups on unix, job objects on windows, and complete sibling results.
+- **[hermes-agent #177766](https://github.com/NousResearch/hermes-agent/pull/177766)**: corrupt session model_config JSON leaked decode errors into session lineage and model switching. now decodes it tolerantly and keeps both paths safe.
 - **[KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)**: restarting the channel server on windows could leave helper processes and old keys alive. now reaps the whole process tree before respawn, handles cancellation and launcher exit, and uses a windows job object.
 - **[glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5)**: chats that shared a system prompt kept recomputing the same prefix. added a shared prompt cache for chat prompts.
 - **[openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019)**: cohere v2 chat and streaming events were missing or raising attribute errors. rebuilt event emission for v2 responses and messages, with regression tests.

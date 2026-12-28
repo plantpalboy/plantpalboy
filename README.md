@@ -43,7 +43,7 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 ## how an idea goes through my crew
 
 <p align="center">
-  <img src="./crew.gif" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others" />
+  <img src="./crew.gif" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others. some of the crew are in there too: Fuzz Kaiju peeks in at the idea, Slice E the toast stands on the little computer to check the plan, and Drizzle waters the plants with a private rain cloud" />
 </p>
 
 1. **idea.** starts with me. usually an art experiment or a weird question.
@@ -62,7 +62,7 @@ i run it all through [paseo](https://paseo.sh), swapping models and workflows da
   <img src="./faces/slice-e.gif" width="118" alt="Slice E: a slice of toast with a fried egg on it. the yolk is one of the eyes" />
   <img src="./faces/fuzz-kaiju.gif" width="118" alt="Fuzz Kaiju: a big furry teal monster with three eyes, a huge smile and a small pink party hat" />
   <img src="./faces/memory-houdini.gif" width="118" alt="Memory Houdini: an escape artist hanging upside down, long black hair falling towards the floor" />
-  <img src="./faces/vault-breaker.gif" width="118" alt="Vault Breaker: a raccoon in a red beanie listening to a small safe with a stethoscope" />
+  <img src="./faces/vault-breaker.gif" width="118" alt="Vault Breaker: a raccoon in a red beanie next to a small safe" />
   <img src="./faces/drizzle.gif" width="118" alt="Drizzle: a teal troll with a very long nose, wet blue hair and a private rain cloud" />
 </p>
 

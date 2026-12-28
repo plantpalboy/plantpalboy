@@ -28,7 +28,13 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 
 **in other people's projects**
 
-when something breaks in a tool i use, i fix it and send it back. prs i opened in other people's projects: [hermes-agent #177574](https://github.com/NousResearch/hermes-agent/pull/177574), [hermes-agent #177629](https://github.com/NousResearch/hermes-agent/pull/177629), [ollama #20984](https://github.com/ollama/ollama/pull/20984), [ollama #20986](https://github.com/ollama/ollama/pull/20986), [opencode #76017](https://github.com/anomalyco/opencode/pull/76017), [opencode #76024](https://github.com/anomalyco/opencode/pull/76024), [opencode #76752](https://github.com/anomalyco/opencode/pull/76752), [llama.cpp #35827](https://github.com/ggml-org/llama.cpp/pull/35827), [openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019), [agentdojo #290](https://github.com/ethz-spylab/agentdojo/pull/290), [ld-decode #1087](https://github.com/happycube/ld-decode/pull/1087), [git-cliff #1719](https://github.com/orhun/git-cliff/pull/1719), [glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5), [KiroCrew #60987](https://github.com/kirodotdev/KiroCrew/pull/60987) and [KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)
+when something breaks in a tool i use, i fix it and send it back. a few of the bigger fixes i sent upstream:
+
+- **[hermes-agent #177574](https://github.com/NousResearch/hermes-agent/pull/177574)**: timed-out pre-push checks crashed the whole summary and left child processes running. rebuilt the check lifecycle with per-job timeouts, process groups on unix, job objects on windows, and complete sibling results.
+- **[KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)**: restarting the channel server on windows could leave helper processes and old keys alive. now reaps the whole process tree before respawn, handles cancellation and launcher exit, and uses a windows job object.
+- **[glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5)**: chats that shared a system prompt kept recomputing the same prefix. added a shared prompt cache for chat prompts.
+- **[openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019)**: cohere v2 chat and streaming events were missing or raising attribute errors. rebuilt event emission for v2 responses and messages, with regression tests.
+- **[git-cliff #1719](https://github.com/orhun/git-cliff/pull/1719)**: prepending a changelog duplicated the header when the old file used crlf, was trimmed, or was post-processed. now matches the rendered header reliably and adds tests.
 
 ## how an idea goes through my crew
 

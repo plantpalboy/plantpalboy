@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.gif" width="100%" alt="plantpalboy: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
+  <img src="./header.gif" width="100%" alt="Daniel James Alexander: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art" />
 </p>
 
 <p align="center"><i>artist + builder. i make art and write code to make more art</i></p>

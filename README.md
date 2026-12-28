@@ -10,7 +10,7 @@
 
 most of my ideas start with a question nobody asked. what if files could rot? what if a graphics card had a telephone operator? then i build it to find out
 
-i'm an artist first. i also build the tools i wish i had. before i started using ai i taught myself arch linux and vim and wrote my whole hyprland setup by hand
+i'm an artist first. i love dreaming up big weird things, building the tools i wish i had and helping people get more out of the computers they already own. before i started using ai i taught myself arch linux and vim and wrote my whole hyprland setup by hand
 
 how much more can i squeeze out of one rtx 3090? apparently i can spend a lot of time on that question lol. i tune local models, work on cuda kernels and quantization, and benchmark the changes on my card. i've also spent time on rented h200s tracking down why a model would crash when the conversation got long
 

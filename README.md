@@ -35,15 +35,10 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 when something breaks in a tool i use, i fix it and send it back. a few of the bigger fixes i sent upstream:
 
 - **[hermes-agent #177574](https://github.com/NousResearch/hermes-agent/pull/177574)**: timed-out pre-push checks crashed the whole summary and left child processes running. rebuilt the check lifecycle with per-job timeouts, process groups on unix, job objects on windows, and complete sibling results.
-- **[hermes-agent #177766](https://github.com/NousResearch/hermes-agent/pull/177766)**: corrupt session model_config JSON leaked decode errors into session lineage and model switching. now decodes it tolerantly and keeps both paths safe.
 - **[KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)**: restarting the channel server on windows could leave helper processes and old keys alive. now reaps the whole process tree before respawn, handles cancellation and launcher exit, and uses a windows job object.
-- **[KiroCrew #61033](https://github.com/kirodotdev/KiroCrew/pull/61033)**: marked UTF-16/UTF-32 text files were classified as binary in text diffs because of NUL bytes before the BOM. added wide encoding detection, codec selection for text views, and regression tests.
 - **[glimmer-turbo #5](https://github.com/NevermindNilas/glimmer-turbo/pull/5)**: chats that shared a system prompt kept recomputing the same prefix. added a shared prompt cache for chat prompts.
 - **[openllmetry #5019](https://github.com/traceloop/openllmetry/pull/5019)**: cohere v2 chat and streaming events were missing or raising attribute errors. rebuilt event emission for v2 responses and messages, with regression tests.
 - **[threecrate #263](https://github.com/rajgandhi1/threecrate/pull/263)**: ball pivoting left almost every edge open on a simple sphere because triangles did not share vertices. reworked surface construction so the result is one connected component with nearly all edges closed.
-- **[git-cliff #1719](https://github.com/orhun/git-cliff/pull/1719)**: prepending a changelog duplicated the header when the old file used crlf, was trimmed, or was post-processed. now matches the rendered header reliably and adds tests.
-- **[Portkey-AI/gateway #1990](https://github.com/Portkey-AI/gateway/pull/1990)**: when a streaming client disconnected, upstream model requests kept running and retrying. now cancels the upstream reader and passes the client abort signal into fetch, merged with timeout handling.
-- **[llama-swap #1565](https://github.com/mostlygeek/llama-swap/pull/1565)**: aliases of unlisted models were not listed correctly and trimmed self-aliases could expose the hidden model id. now lists aliases for unlisted models when enabled, skips trimmed self-aliases, and documents the interaction.
 
 ## how an idea goes through my crew
 

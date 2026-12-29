@@ -144,3 +144,7 @@ i'm putting more of my stuff out as open source. if there's something that would
 <p align="center">
   <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it. Slice E, a slice of toast, naps on the dog's back. Vault Breaker the raccoon tries to sneak past with a safe, and helper, the old computer, pops up to see what's going on" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/sponsors/plantpalboy"><img src="https://img.shields.io/badge/Sponsor%20me-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=github&logoColor=white" alt="Sponsor me on GitHub"></a>
+</p>

@@ -66,13 +66,6 @@ i run it all through [paseo](https://paseo.sh), swapping models and workflows da
   <img src="./faces/drizzle.gif" width="118" alt="Drizzle: a teal troll with a very long nose, wet blue hair and a private rain cloud" />
 </p>
 
-- **helper:** "done. also i moved your cup, it was near the edge."
-- **Slice E** checks everybody's plans and lives in the toaster. there's a small rug
-- **Fuzz Kaiju:** "HELLO. I AM TYPING WITH ONE FINGER. IT IS GOING WELL."
-- **Memory Houdini:** "hey, nice ceiling. you're standing on it."
-- **Vault Breaker** got the safe open. there was a smaller safe in it, and lunch was in that one
-- **Drizzle:** "sorry. sorry about the floor. sorry, that's your bag."
-
 ### stuff i stick to
 
 - **confidence isn't proof.** ai sounds sure of itself even when it's completely wrong. if it doesn't hold up, it gets cut.

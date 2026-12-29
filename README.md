@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header.gif" width="100%" alt="Daniel James Alexander: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art. some of the crew drop by: Fuzz Kaiju looks over the letters, Drizzle walks through the code rain under a private cloud, Memory Houdini hangs upside down from the top" />
+  <img src="./header.webp" width="100%" alt="Daniel James Alexander: artist, builder, one-person studio. a typed dog barks and little windows open: agent workflows, model optimizations, sound, games, tools, art. some of the crew drop by: Fuzz Kaiju looks over the letters, Drizzle walks through the code rain under a private cloud, Memory Houdini hangs upside down from the top" />
 </p>
 
 <p align="center"><i>artist + builder. i make art and write code to make more art</i></p>
@@ -43,7 +43,7 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 ## how an idea goes through my crew
 
 <p align="center">
-  <img src="./crew.gif" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others. some of the crew are in there too: Fuzz Kaiju peeks in at the idea, Slice E the toast stands on the little computer to check the plan, and Drizzle waters the plants with a private rain cloud" />
+  <img src="./crew.webp" width="100%" alt="six little windows in the dark, and a light goes from one to the next. 1 idea: the typed dog thinks of a plant. 2 plan: a little old computer cuts the drawing into four pieces. 3 build: four old computers each build a piece and one gets it wrong. 4 check: another old computer goes over it with a magnifying glass, says nope, and the bad piece gets redone. 5 my call: the dog looks and says yep. 6 ship: the plant goes on a shelf with the others. some of the crew are in there too: Fuzz Kaiju peeks in at the idea, Slice E the toast stands on the little computer to check the plan, and Drizzle waters the plants with a private rain cloud" />
 </p>
 
 1. **idea.** starts with me. usually an art experiment or a weird question.
@@ -142,7 +142,7 @@ i'm putting more of my stuff out as open source. if there's something that would
 <br>
 
 <p align="center">
-  <img src="./footer.gif" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it. Slice E, a slice of toast, naps on the dog's back. Vault Breaker the raccoon tries to sneak past with a safe, and helper, the old computer, pops up to see what's going on" />
+  <img src="./footer.webp" width="100%" alt="lights off: the typed dog asleep above a little task bar, with big z's floating up, until a little bug wakes it. Slice E, a slice of toast, naps on the dog's back. Vault Breaker the raccoon tries to sneak past with a safe, and helper, the old computer, pops up to see what's going on" />
 </p>
 
 <p align="center">

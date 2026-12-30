@@ -4,6 +4,10 @@
 
 <p align="center"><i>artist + builder. i make art and write code to make more art</i></p>
 
+<p align="center">
+  <a href="https://github.com/sponsors/plantpalboy"><img src="https://img.shields.io/badge/Sponsor%20me-GitHub%20Sponsors-ea4aaa?style=for-the-badge&logo=github&logoColor=white" alt="Sponsor me on GitHub"></a>
+</p>
+
 ---
 
 ## hey

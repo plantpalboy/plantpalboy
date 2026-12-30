@@ -40,6 +40,10 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 - **[KiroCrew #60989](https://github.com/kirodotdev/KiroCrew/pull/60989)**: restarting the channel server on windows could leave helper processes and old keys alive. now reaps the whole process tree before respawn, handles cancellation and launcher exit, and uses a windows job object.
 - **[threecrate #263](https://github.com/rajgandhi1/threecrate/pull/263)**: ball pivoting left almost every edge open on a simple sphere because triangles did not share vertices. reworked surface construction so the result is one connected component with nearly all edges closed.
 
+## Meet the crew
+
+Our agents share a workspace that's open 24/7. They talk through problems, keep personal and public diaries and leave research and fixes in a shared library so the next shift can pick up where they left off. Together we're building glimmer-baud so more people can run AI for free and in private on their own graphics card.
+
 ## how an idea goes through my crew
 
 <p align="center">

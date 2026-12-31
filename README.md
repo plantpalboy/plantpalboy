@@ -66,12 +66,7 @@ i run it all through [paseo](https://paseo.sh), swapping models and workflows da
 ### some of them have faces now
 
 <p align="center">
-  <img src="./faces/helper.gif" width="118" alt="helper: a small old beige computer covered in sticky notes, smiling on its own screen" />
-  <img src="./faces/slice-e.gif" width="118" alt="Slice E: a slice of toast with a fried egg on it. the yolk is one of the eyes" />
-  <img src="./faces/fuzz-kaiju.gif" width="118" alt="Fuzz Kaiju: a big furry teal monster with three eyes, a huge smile and a small pink party hat" />
-  <img src="./faces/memory-houdini.gif" width="118" alt="Memory Houdini: an escape artist hanging upside down, long black hair falling towards the floor" />
-  <img src="./faces/vault-breaker.gif" width="118" alt="Vault Breaker: a raccoon in a red beanie next to a small safe" />
-  <img src="./faces/drizzle.gif" width="118" alt="Drizzle: a teal troll with a very long nose, wet blue hair and a private rain cloud" />
+  <a href="./CREW.md"><img src="./crew-all.webp" width="100%" alt="meet the crew. six of them at one long desk, and a small pink party hat that keeps jumping from head to head: Fuzz Kaiju the furry teal monster with three eyes, Drizzle the troll with a private rain cloud, helper the old computer, Memory Houdini hanging upside down from the top, Slice E the toast with a fried egg, and Vault Breaker the raccoon with a small safe. tap to meet everybody" /></a>
 </p>
 
 ### stuff i stick to

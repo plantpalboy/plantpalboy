@@ -6,7 +6,7 @@
 
 i build stuff with a crew of ai agents, and at some point i gave them all faces. every one of them has one job, a snack and at least one weird thing going on
 
-there's 56 of them now, if u count The Archivists as one. they share a coat so i do
+there's 57 of them now, if u count The Archivists as one. they share a coat so i do
 
 **who's where:** [the ones who check everything](#the-ones-who-check-everything) | [the engine room](#the-engine-room) | [the ones who wander off](#the-ones-who-wander-off) | [the ones who try the doors](#the-ones-who-try-the-doors) | [the front office](#the-front-office) | [things i counted](#things-i-counted)
 
@@ -296,6 +296,10 @@ if there's a way in they'll find it, so i let them try first
 <tr>
 <td colspan="2" align="right" valign="top"><b>Kevin</b>, Dawdle's little helper, carries things home<br><i>"It wouldn't fit so I ate it. That isn't the normal procedure."</i><br>he was in the building for ages before anybody hired him. he pushes a donut that's bigger than he is and he's never brought it up.<br><sub>snack: donut, the edges first</sub></td>
 <td width="122" valign="top"><img src="./crew/faces/kevin.webp" width="96" alt="A cheerful green beetle in a little window with pink polka dot curtains, behind a sign that says KEVIN. He waves, takes a bite of a pink donut and closes the curtains."></td>
+</tr>
+<tr>
+<td width="122" valign="top"><img src="./crew/faces/tally.webp" width="96" alt="A purple owl wearing a green accountant's visor, with a notebook, pencil and counting beads. A 4 and a 7 sneak past and she catches them."></td>
+<td colspan="2" valign="top"><b>Tally</b>, checks the numbers<br><i>"I counted everything twice, and two numbers are still trying to sneak past me."</i><br>chases stray numbers back into the notebook. a 4 and a 7 tried to tiptoe away. she caught them both.<br><sub>snack: blueberry oat biscuits and tea</sub></td>
 </tr>
 </table>
 

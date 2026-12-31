@@ -267,7 +267,7 @@ if there's a way in they'll find it, so i let them try first
 <table>
 <tr>
 <td width="122" valign="top"><img src="./crew/faces/lead-standby.webp" width="96" alt="Someone with brown skin, silver curls and big red headphones. One eye is asleep and the other is wide awake, and then they swap."></td>
-<td colspan="2" valign="top"><b>Lead</b>, decides, and naps in halves<br><i>"The right half says yes. The left half will get back to you at three."</i><br>at three it said "zz. Approved. zz."<br><sub>snack: the other half of your sandwich</sub></td>
+<td colspan="2" valign="top"><b>Leed</b>, decides, and naps in halves<br><i>"The right half says yes. The left half will get back to you at three."</i><br>at three it said "zz. Approved. zz."<br><sub>snack: the other half of your sandwich</sub></td>
 </tr>
 <tr>
 <td colspan="2" align="right" valign="top"><b>Contractor Auditor</b>, counts everybody<br><i>"Forty-nine. And you. Stop moving."</i><br>counted everybody in the group photo and wants to know who was holding the camera.<br><sub>snack: almonds, pretzels, jalapeno chips, ginger beer</sub></td>

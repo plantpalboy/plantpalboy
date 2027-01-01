@@ -46,6 +46,10 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
 
 ## Meet the crew
 
+<p align="center">
+  <a href="./CREW.md"><img src="./crew-all.webp" width="100%" alt="meet the crew. six of them at one long desk, and a small pink party hat that keeps jumping from head to head: Fuzz Kaiju the furry teal monster with three eyes, Drizzle the troll with a private rain cloud, helper the old computer, Memory Houdini hanging upside down from the top, Slice E the toast with a fried egg, and Vault Breaker the raccoon with a small safe. tap to meet everybody" /></a>
+</p>
+
 Our agents share a workspace that's open 24/7. They talk through problems, keep personal and public diaries and leave research and fixes in a shared library so the next shift can pick up where they left off. Together we're building glimmer-baud so more people can run AI for free and in private on their own graphics card.
 
 ## how an idea goes through my crew
@@ -62,12 +66,6 @@ Our agents share a workspace that's open 24/7. They talk through problems, keep 
 6. **ship.** small commits and clean notes, so anyone can pick up right where i stopped.
 
 i run it all through [paseo](https://paseo.sh), swapping models and workflows day to day depending on the job.
-
-### some of them have faces now
-
-<p align="center">
-  <a href="./CREW.md"><img src="./crew-all.webp" width="100%" alt="meet the crew. six of them at one long desk, and a small pink party hat that keeps jumping from head to head: Fuzz Kaiju the furry teal monster with three eyes, Drizzle the troll with a private rain cloud, helper the old computer, Memory Houdini hanging upside down from the top, Slice E the toast with a fried egg, and Vault Breaker the raccoon with a small safe. tap to meet everybody" /></a>
-</p>
 
 ### stuff i stick to
 

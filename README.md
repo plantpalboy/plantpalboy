@@ -31,7 +31,7 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 **u can open these right now**
 
 - **[glimmer baud](https://github.com/plantpalboy/glimmer-baud)** lets you run Muse Glimmer 1.5 30B for free and in private on one RTX 3090 (Windows 10/11 and Arch Linux), with parity checks, verified setup scripts, and published benchmarks
-- **[bloop maker](https://github.com/plantpalboy/bloop-maker)** press a picture, get a game song. free, no ai and no account, open it at [bloopmaker.net](https://bloopmaker.net): pick a mood, nudge it, and save a loop, a full song or midi for your game
+- **[bloop maker](https://github.com/plantpalboy/bloop-maker)** press a picture, get a game song. free, no ai and no account: pick a mood, nudge it, and save a loop, a full song or midi for your game. open it at [bloopmaker.net](https://bloopmaker.net)
 - **[switchboard](https://github.com/plantpalboy/switch.board)** shares one graphics card between a bunch of programs. it looks like an old telephone exchange, and u drag the cable to whoever goes next
 
 **still in the workshop**

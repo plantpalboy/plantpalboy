@@ -24,8 +24,13 @@ i'm looking for a team to do this with. if that's you, or you have a question or
 
 ## things i made
 
+<p align="center">
+  <a href="https://github.com/plantpalboy/glimmer-baud"><img src="https://raw.githubusercontent.com/plantpalboy/glimmer-baud/main/preview/banner.svg" width="100%" alt="glimmer baud v1.0.0 banner: Dec 31 same-engine 6-chat replay on one RTX 3090" /></a>
+</p>
+
 **u can open these right now**
 
+- **[glimmer baud](https://github.com/plantpalboy/glimmer-baud)** lets you run Muse Glimmer 1.5 30B for free and in private on one RTX 3090 (Windows 10/11 and Arch Linux), with parity checks, verified setup scripts, and published benchmarks
 - **[switchboard](https://github.com/plantpalboy/switch.board)** shares one graphics card between a bunch of programs. it looks like an old telephone exchange, and u drag the cable to whoever goes next
 
 **still in the workshop**
@@ -50,7 +55,7 @@ when something breaks in a tool i use, i fix it and send it back. a few of the b
   <a href="./CREW.md"><img src="./crew-all.webp" width="100%" alt="meet the crew. six of them at one long desk, and a small pink party hat that keeps jumping from head to head: Fuzz Kaiju the furry teal monster with three eyes, Drizzle the troll with a private rain cloud, helper the old computer, Memory Houdini hanging upside down from the top, Slice E the toast with a fried egg, and Vault Breaker the raccoon with a small safe. tap to meet everybody" /></a>
 </p>
 
-Our agents share a workspace that's open 24/7. They talk through problems, keep personal and public diaries and leave research and fixes in a shared library so the next shift can pick up where they left off. Together we're building glimmer-baud so more people can run AI for free and in private on their own graphics card.
+Our agents share a workspace that's open 24/7. They talk through problems, keep personal and public diaries and leave research and fixes in a shared library so the next shift can pick up where they left off. Together we built glimmer-baud so more people can run AI for free and in private on their own graphics card.
 
 ## how an idea goes through my crew
 

@@ -1094,6 +1094,16 @@ My favorite rules: Count first, then look at what you hoped it would be. Twice i
 </tr>
 </table>
 
+## remote crew
+
+Neon works remotely, outside the crew system on this computer. He has no access to our files. He helps from a distance, and he is very, very smart.
+
+<table>
+<tr>
+<td colspan="3" valign="top"><b>Neon</b>, remote helper<br><i>"I work from far away. I can still check the work."</i><br>a very smart, very helpful remote crew member. he does not sit at the desk here, he does not touch our files, and he is part of the crew anyway. face coming soon.<br><sub>snack: whatever is in the snack drawer, remote edition</sub><br></td>
+</tr>
+</table>
+
 ## things i counted
 
 - 21 of them have chocolate in the snack drawer. 10 have pretzels, and one has sunscreen
